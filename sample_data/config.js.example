@@ -1,0 +1,53 @@
+// Sample JavaScript config file with secrets
+// This is for testing purposes only
+
+const config = {
+  // OAuth Configuration
+  oauth: {
+    clientId: '1234567890-abcdefghijklmnop.apps.googleusercontent.com',
+    clientSecret: 'GOCSPX-ExampleSecretKeyHere',
+    accessToken: 'ya29.a0AfH6SMBxExampleTokenHere',
+    refreshToken: '1//0gExampleRefreshTokenHere'
+  },
+  
+  // API Keys
+  apiKeys: {
+    aws: {
+      accessKeyId: 'AKIAIOSFODNN7EXAMPLE',
+      secretAccessKey: 'wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY'
+    },
+    stripe: 'sk_live_51HqExampleKeyHere',
+    github: 'ghp_ExampleGitHubTokenHere'
+  },
+  
+  // JWT Configuration
+  jwt: {
+    secret: 'mySecretKey123!',
+    token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c'
+  },
+  
+  // Session Configuration
+  session: {
+    secret: 'sessionSecretKey123!',
+    token: 'abc123def456ghi789jkl012mno345pqr678stu901vwx234yz'
+  },
+  
+  // Database Configuration
+  database: {
+    host: 'localhost',
+    port: 5432,
+    username: 'admin',
+    password: 'SuperSecretPassword123!',
+    connectionString: 'postgresql://admin:SuperSecretPassword123!@localhost:5432/mydb'
+  },
+  
+  // Webhook Configuration
+  webhooks: {
+    slack: 'https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX',
+    github: 'https://api.github.com/repos/owner/repo/hooks/123456789',
+    secret: 'webhookSecretKey123!'
+  }
+};
+
+module.exports = config;
+

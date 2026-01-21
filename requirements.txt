@@ -1,0 +1,16 @@
+# Hybrid AI Red Team Framework Dependencies
+# Python 3.7+ required
+
+# Core AI/ML Libraries
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# Optional: For advanced semantic analysis (uncomment if needed)
+# sentence-transformers>=2.2.0
+# torch>=1.12.0  # Required by sentence-transformers
+
+# Graph-based reasoning
+networkx>=2.6.0
+
+# Model persistence
+joblib>=1.1.0
